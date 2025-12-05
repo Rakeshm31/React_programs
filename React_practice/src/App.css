@@ -1,0 +1,10 @@
+.h{
+  color: red;
+  background-color: yellow;
+  padding:10px;
+}
+
+.App{
+  text-align: center;
+  margin-top: 50px;
+}

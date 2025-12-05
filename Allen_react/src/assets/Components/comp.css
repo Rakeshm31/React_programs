@@ -1,0 +1,23 @@
+.m1-allen{
+    
+    background-color: rgb(180, 157, 157);
+    margin: 0px;
+    padding-left:70px;
+    padding-top: 5vh;
+    padding-bottom: 5vh;
+}
+.buttons-allen{
+    justify-items: left;
+    padding-left: 10px;
+}
+.but1-allen{
+    border-radius: 4cap;
+    padding: 12px;
+    margin: 10px;
+}
+.box-allen{
+    width: 14em;
+    height: 14em;
+    background-color: rgb(207, 207, 221);
+    padding-right: 90px;
+}
